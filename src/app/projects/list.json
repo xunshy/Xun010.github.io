@@ -90,5 +90,17 @@
 		],
 		"github": "https://github.com/YYsuni/curve-arrow",
 		"npm": "https://www.npmjs.com/package/curve-arrow"
+	},
+	{
+		"name": "赛博partner生成",
+		"year": 2026,
+		"image": "blob:https://www.xunovo-wiki.tech/a66b7827-9078-4428-824d-39e854e35c4b",
+		"url": "https://new-partner-api.vercel.app",
+		"description": "赛博partner生成器,直接new一个对象",
+		"tags": [
+			"new-partner",
+			"沙雕应用"
+		],
+		"github": "https://github.com/xunshy/new-partner"
 	}
 ]
