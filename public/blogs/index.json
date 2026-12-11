@@ -1,5 +1,18 @@
 [
   {
+    "slug": "pstack-pr-workflow",
+    "title": "4 天合入 1150 个 PR 靠的不是更强的模型：pstack 的 AI 工程护栏",
+    "tags": [
+      "AI Agent",
+      "工程实践",
+      "经验"
+    ],
+    "date": "2026-12-10T18:19",
+    "summary": "土豆姐用 AI Agent 4 天合入约 1150 个 PR 的工程框架：先扎深再并行，窄 PR、独立验收、过夜小步迭代。",
+    "hidden": false,
+    "category": ""
+  },
+  {
     "slug": "ai-collab-strategy",
     "title": "别再堆长提示词了：从「土豆姐」的 7 条提示词里学到的 AI 协作方法",
     "tags": [
